@@ -35,8 +35,8 @@ export const contactTranslations: { en: ContactText; nl: ContactText } = {
   en: {
     sectionLabel: 'Contact',
     formHeading: 'Get in touch',
-    formIntro: "We'd welcome the opportunity to discuss how we can serve your investment needs.",
-    conversationHeading: "Let's have a conversation.",
+    formIntro: "We’d welcome the opportunity to discuss how we can serve your investment needs.",
+    conversationHeading: "Let’s have a conversation.",
     emileName: 'Emile van Thiel',
     emileRole: 'Managing Partner',
     jeroenName: 'Jeroen Wulfse',
@@ -67,7 +67,7 @@ export const contactTranslations: { en: ContactText; nl: ContactText } = {
   nl: {
     sectionLabel: 'Contact',
     formHeading: 'Neem contact op',
-    formIntro: 'Wij verwelkomen graag de gelegenheid om te bespreken hoe wij u kunnen dienen op het gebied van vermogensbeheer.',
+    formIntro: 'Wij gaan graag met u in gesprek over hoe wij u kunnen ondersteunen bij uw beleggingsbehoeften.',
     conversationHeading: 'Laten we in gesprek gaan.',
     emileName: 'Emile van Thiel',
     emileRole: 'Managing Partner',

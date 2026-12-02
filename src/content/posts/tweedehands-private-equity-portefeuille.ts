@@ -6,24 +6,22 @@ const post: Post = {
   author: 'Team Bluemetric',
   date: '2023-08-01',
   tag: 'Private Equity',
-  image: '/images/blog/tweedehands-private-equity.png',
-  body: `Replacement is inherent to the structure of private equity investments. After the "shelf life" of the fund expires, the investor must find a replacement to maintain exposure to the asset class. In the event that an investor is not satisfied with the size of the allocation or the quality of the fund, the investor can resell their investment on the second-hand Secondary market.
+  image: '/images/blog/tweedehands-en-fig1.png',
+  body: `Replacement is inherent to the structure of private equity investments. After the “shelf life” of the fund expires, the investor must find a replacement to maintain exposure to the asset class. In the event that an investor is not satisfied with the size of the allocation or the quality of the fund, the investor can resell their investment on the second-hand Secondary market.
 
-The assets under management on the Secondary market have grown strongly in recent years in line with private equity. Accordingly, the volume of private equity transactions traded on the secondary market also increased. Furthermore, fund managers increasingly implemented complex structures to invest their capital, which may have an impact on investors.
+The assets under management on the Secondary market have grown strongly in recent years in line with private equity. Accordingly, the volume of private equity transactions traded on the secondary market also increased (see figure). Furthermore, fund managers increasingly implemented complex structures to invest their capital, which may have an impact on investors. In principle, Secondary parties use two structures for their transactions.
 
-![](/images/blog/tweedehands-private-equity.png)
-
-In principle, Secondary parties use two structures for their transactions.
+![Transaction volume in USD billions](/images/blog/tweedehands-en-fig1.png)
 
 ## 1. Traditional Secondary Transactions (LP Transactions)
 
 In Limited Partner transactions (LP transactions), the private equity investor sells part of their portfolio to a Secondary fund. This often occurs at a discount, whereby the fund reports high early returns. To illustrate: the discount in the second half of 2022 averaged 16%, which directly results in a multiple of 1.2x.
 
-Investors opt for such transactions at (i) a marginal residual value in the fund, (ii) the expiry of the fund term at a fund-of-funds, (iii) a need for liquidity, or (iv) rebalancing. The latter reason played an important role in 2022. After price declines in capital markets led to a relatively increased exposure to private equity, institutional investors proceeded to sell their stakes to rebalance their portfolio: the so-called "denominator effect."
+Investors opt for such transactions at (i) a marginal residual value in the fund, (ii) the expiry of the fund term at a fund-of-funds, (iii) a need for liquidity, or (iv) rebalancing. The latter reason played an important role in 2022. After price declines in capital markets led to a relatively increased exposure to private equity, institutional investors proceeded to sell their stakes to rebalance their portfolio: the so-called “denominator effect.”
 
 ## 2. Complex Secondary Transactions (GP-led Transactions)
 
-In a GP-led transaction, the private equity fund manager is looking for liquidity. These situations arise when (i) at the end of the fund term the remaining companies in the portfolio need to be sold, or (ii) when the fund manager wants to realize profits while maintaining control, because the company in question still has significant upside potential.
+In a GP-led transaction, the private equity fund manager is looking for liquidity. These situations arise when (i) at the end of the fund term the remaining companies in the portfolio need to be sold, or (ii) when the fund manager wants to realise profits while maintaining control, because the company in question still has significant upside potential.
 
 The volume in GP-led transactions depends on the amount of available capital, the number of companies offered, and the development of (complex) transaction structures. These factors have contributed to explosive growth in this market segment in recent years. Thus, GP-led transactions offer a solution for fund managers to generate liquidity while continuing to implement value creation initiatives.
 
@@ -38,7 +36,7 @@ For investors, some of the conflicts of interest can be resolved by (i) an indep
 
 ## Impact for Investors
 
-Recent developments on the Secondary market have an impact on virtually all investors in Private Equity. First, an ever-larger proportion of fund managers are using GP-led transactions. Investors must then determine whether they want to "roll over" their stake. However, due to the short evaluation period, many investors are unable to investigate the transaction and proceed to a mandatory liquidation.
+Recent developments on the Secondary market have an impact on virtually all investors in Private Equity. First, an ever-larger proportion of fund managers are using GP-led transactions. Investors must then determine whether they want to “roll over” their stake. However, due to the short evaluation period, many investors are unable to investigate the transaction and proceed to a mandatory liquidation.
 
 Furthermore, the increase in GP-led transactions changes the risk profile of investments in the Secondary market. Traditional LP transactions lead to a broadly diversified portfolio with hundreds of underlying participations, while GP-led transactions are often more concentrated in nature. This concentration requires more capacity from the Secondary party to conduct thorough research into the portfolio companies.
 

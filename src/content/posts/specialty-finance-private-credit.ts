@@ -11,7 +11,7 @@ const post: Post = {
 
 ## From Banks to Alternative Lenders
 
-For a long time, banks held a near-monopoly on credit provision. Since the 2008 financial crisis, however, regulation has tightened considerably, making lending less economically attractive for banks. As a result, banks scaled back their financing activities, particularly in complex or higher-risk loans. One party's loss is another's gain: the resulting 'financing gap' was filled by alternative lenders such as Private Credit funds. Since then, this market has grown strongly to a size exceeding USD 1.7 trillion.
+For a long time, banks held a near-monopoly on credit provision. Since the 2008 financial crisis, however, regulation has tightened considerably, making lending less economically attractive for banks. As a result, banks scaled back their financing activities, particularly in complex or higher-risk loans. One party’s loss is another’s gain: the resulting ‘financing gap’ was filled by alternative lenders such as Private Credit funds. Since then, this market has grown strongly to a size exceeding USD 1.7 trillion.
 
 Fintech companies have added a new layer to this market with solutions such as buy-now-pay-later (e.g. Klarna) and online business lending (e.g. Square). These parties, also known as _originators_, are, like banks, dependent on capital for their operations. Where banks obtain capital through depositors, originators source it partly through Specialty Finance funds: a promising strategy with a current market size of approximately USD 250 billion.
 
@@ -21,7 +21,7 @@ Specialty Finance focuses on lending to originators, who in turn extend capital 
 
 This structure produces a return profile as illustrated in Figure 1. The grey dashed line shows that the return on the underlying loans declines linearly as default rates rise. However, by sacrificing a portion of the upside return, Specialty Finance funds build a buffer into their transactions against market shocks (see blue line). At a 7% default rate, comparable to 2008 levels, the structured transaction still achieves a return of 14%, while the underlying loans return just 11% at that same default level.
 
-![Figure 1 — Impact of Structuring (Illustrative)](/images/sf-structuring-impact.svg)
+![Figure 1: Impact of Structuring (illustrative)](/images/blog/specialty-finance-private-credit-en-fig1.png)
 
 ## A Versatile Instrument for Investors
 
@@ -37,9 +37,9 @@ While Specialty Finance forms part of the Private Credit landscape, it distingui
 
 In addition to potential diversification within a portfolio, the historical returns of the asset class have been attractive. Funds started between 1994 and 2021 achieved an average IRR of approximately 12% (see Figure 2), although some dispersion exists, driven by factors such as risk profile, structuring approach, and the skill of the fund manager. In short, integrating this asset class into a portfolio requires careful comparison of the different investment options available.
 
-![Figure 2 — IRR Distribution: Specialty Finance Funds (1994–2021)](/images/sf-irr-distribution.svg)
+![Figure 2: IRR Distribution of Specialty Finance Funds (1994-2021)](/images/blog/specialty-finance-private-credit-en-fig2.png)
 
-_Source: Cambridge Associates LLC. Outliers excluded for scale purposes (IRR outliers: −8.5%, 30.8%, 38.5% and 83.3%)._
+_Source: Cambridge Associates LLC. Outliers have been excluded for scaling purposes. IRR outliers are –8.5%, 30.8%, 38.5% and 83.3%._
 
 ## New Category, New Considerations
 

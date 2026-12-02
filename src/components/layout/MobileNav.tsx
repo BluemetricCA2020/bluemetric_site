@@ -2,6 +2,7 @@ import { useEffect, useRef, useCallback } from 'react'
 import { NavLink, Link } from 'react-router-dom'
 import { useT } from '../../hooks/useT'
 import { navTranslations } from '../../i18n/translations/nav'
+import { useLanguage } from '../../i18n/LanguageContext'
 
 interface MobileNavProps {
   open: boolean
@@ -10,6 +11,7 @@ interface MobileNavProps {
 
 export default function MobileNav({ open, onClose }: MobileNavProps) {
   const t = useT(navTranslations)
+  const { lang, setLang } = useLanguage()
   const overlayRef = useRef<HTMLDivElement>(null)
 
   const getFocusableElements = useCallback(() => {
@@ -67,19 +69,18 @@ export default function MobileNav({ open, onClose }: MobileNavProps) {
       className={`mobile-nav-overlay${open ? ' open' : ''}`}
       role="dialog"
       aria-modal="true"
-      aria-label="Navigation menu"
+      aria-label={t.mobileNavLabel}
     >
       <NavLink to="/" className={({ isActive }) => isActive ? 'active' : ''} onClick={onClose} end>{t.home}</NavLink>
       <NavLink to="/services" className={({ isActive }) => isActive ? 'active' : ''} onClick={onClose}>{t.services}</NavLink>
       <NavLink to="/research" className={({ isActive }) => isActive ? 'active' : ''} onClick={onClose}>{t.research}</NavLink>
       <NavLink to="/team" className={({ isActive }) => isActive ? 'active' : ''} onClick={onClose}>{t.team}</NavLink>
       <NavLink to="/contact" className={({ isActive }) => isActive ? 'active' : ''} onClick={onClose}>{t.contact}</NavLink>
-      {/* DUTCH DISABLED — to re-enable, uncomment the block below */}
-      {/* <div className="mobile-lang-toggle">
+      <div className="mobile-lang-toggle">
         <button className={lang === 'en' ? 'active' : ''} onClick={() => setLang('en')}>EN</button>
         <span>|</span>
         <button className={lang === 'nl' ? 'active' : ''} onClick={() => setLang('nl')}>NL</button>
-      </div> */}
+      </div>
       <div className="mobile-nav-cta">
         <Link to="/contact" className="cta-link" onClick={onClose}>{t.getInTouch}</Link>
         <a href="https://app.powerbi.com/reportEmbed?reportId=993a730b-5d07-42a2-aa40-cbfee12b7849&autoAuth=true&ctid=ebe51614-cea2-4666-b538-68d899bf79ea" className="nav-login" target="_blank" rel="noopener noreferrer">

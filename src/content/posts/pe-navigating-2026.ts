@@ -50,7 +50,7 @@ Currency movements can meaningfully affect returns. The impact of short-term vol
 
 > ✓ Maintain diversification across multiple dimensions, vintages, investment styles, regions, and sectors, for a resilient portfolio.
 > ✓ Define your risk appetite with respect to foreign currency exposure.
-> ✓ Maintain currency discipline: pay, receive, and retain cash flows in the fund's currency.
+> ✓ Maintain currency discipline: pay, receive, and retain cash flows in the fund’s currency.
 
 ## Maintaining Course
 

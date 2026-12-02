@@ -50,6 +50,7 @@ export default function Footer({ showBrandmark = false, brandmarkDirection = 'lt
             <Link to="/complaints-remuneration">{t.complaintsRemuneration}</Link>
 
             <Link to="/disclaimer">{t.disclaimer}</Link>
+            <Link to="/sustainability">{t.sustainability}</Link>
           </div>
         </div>
       </div>

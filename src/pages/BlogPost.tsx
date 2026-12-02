@@ -1,7 +1,8 @@
 import { useParams, Link } from 'react-router-dom'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import { useDocumentTitle } from '../hooks/useDocumentTitle'
-import { getPost } from '../content'
+import { getPost, localizePost } from '../content'
+import { useLanguage } from '../i18n/LanguageContext'
 import Footer from '../components/layout/Footer'
 
 function renderBody(body: string): string {
@@ -24,7 +25,9 @@ function renderBody(body: string): string {
 
 export default function BlogPost() {
   const { slug } = useParams<{ slug: string }>()
-  const post = slug ? getPost(slug) : undefined
+  const { lang } = useLanguage()
+  const found = slug ? getPost(slug) : undefined
+  const post = found ? localizePost(found, lang) : undefined
   useDocumentTitle(post ? `${post.title} | Bluemetric` : 'Bluemetric')
   useScrollAnimation()
 
@@ -39,8 +42,8 @@ export default function BlogPost() {
     )
   }
 
-  const formattedDate = new Date(post.date).toLocaleDateString('en-GB', {
-    year: 'numeric', month: 'long', day: 'numeric',
+  const formattedDate = new Date(post.date).toLocaleDateString(lang === 'nl' ? 'nl-NL' : 'en-GB', {
+    year: 'numeric', month: 'long',
   })
 
   return (

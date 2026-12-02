@@ -10,6 +10,7 @@ import Contact from './pages/Contact'
 import PrivacyPolicy from './pages/PrivacyPolicy'
 import ComplaintsRemuneration from './pages/ComplaintsRemuneration'
 import Disclaimer from './pages/Disclaimer'
+import Sustainability from './pages/Sustainability'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -34,6 +35,7 @@ export default function App() {
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/complaints-remuneration" element={<ComplaintsRemuneration />} />
         <Route path="/disclaimer" element={<Disclaimer />} />
+        <Route path="/sustainability" element={<Sustainability />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>

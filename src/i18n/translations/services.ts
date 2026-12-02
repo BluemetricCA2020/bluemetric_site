@@ -11,6 +11,9 @@ interface ServicesText {
   pageSub: string
   advisoryDesc: string
   advisoryDesc2: string
+  prevLabel: string
+  nextLabel: string
+  slideOf: string
   sectionLabel: string
   sectionHeading: string
   services: Service[]
@@ -22,15 +25,18 @@ export const servicesTranslations: { en: ServicesText; nl: ServicesText } = {
     pageHeading: 'How we serve you',
     pageSub: 'Institutional-grade investment advisory tailored to the needs of ultra-high-net-worth families and Family Offices.',
     advisoryDesc: 'Institutional-grade investment advisory across public and private markets.',
-    advisoryDesc2: 'We combine data-driven insights with access to institutional-quality opportunities, acting as a trusted advisor and specialist to wealthy individuals and family officers.',
+    advisoryDesc2: 'We combine data-driven insights with access to institutional-quality opportunities, acting as a trusted advisor and specialist to wealthy individuals and family offices.',
+    prevLabel: 'Previous',
+    nextLabel: 'Next',
+    slideOf: 'Slide {n} of {total}',
     sectionLabel: 'Our Expertise',
     sectionHeading: 'Five pillars of service',
     services: [
       {
         num: '01',
         title: 'Strategic Asset Allocation',
-        desc: 'Constructing and continuously optimizing diversified portfolios aligned with your long-term objectives and risk appetite.',
-        items: ['Total portfolio construction and optimization', 'Risk-return profiling and scenario analysis', 'Periodic rebalancing'],
+        desc: 'Constructing and continuously optimising diversified portfolios aligned with your long-term objectives and risk appetite.',
+        items: ['Total portfolio construction and optimisation', 'Risk-return profiling and scenario analysis', 'Periodic rebalancing'],
       },
       {
         num: '02',
@@ -60,42 +66,45 @@ export const servicesTranslations: { en: ServicesText; nl: ServicesText } = {
   },
   nl: {
     pageLabel: 'Diensten',
-    pageHeading: 'Hoe wij u dienen',
-    pageSub: 'Institutionele vermogensbegeleiding op maat voor vermogende families en Family Offices.',
-    advisoryDesc: 'Institutional-grade investment advisory across public and private markets.',
-    advisoryDesc2: 'We combine data-driven insights with access to institutional-quality opportunities, acting as a trusted advisor and specialist to wealthy individuals and family officers.',
+    pageHeading: 'Hoe wij u ondersteunen',
+    pageSub: 'Beleggingsadvies van institutionele kwaliteit, afgestemd op de behoeften van zeer vermogende families en Family Offices.',
+    advisoryDesc: 'Beleggingsadvies van institutionele kwaliteit voor publieke en private markten.',
+    advisoryDesc2: 'Wij combineren datagedreven inzichten met toegang tot kansen van institutionele kwaliteit en treden op als vertrouwde adviseur en specialist voor vermogende particulieren en family offices.',
+    prevLabel: 'Vorige',
+    nextLabel: 'Volgende',
+    slideOf: 'Dia {n} van {total}',
     sectionLabel: 'Onze Expertise',
     sectionHeading: 'Vijf pijlers van dienstverlening',
     services: [
       {
         num: '01',
         title: 'Strategische Asset Allocatie',
-        desc: 'Het samenstellen en continu optimaliseren van gediversifieerde portefeuilles, afgestemd op uw langetermijndoelstellingen en risicoprofiel.',
-        items: ['Totale portefeuilleconstructie & -optimalisatie', 'Risico-rendementprofilering en scenarioanalyse', 'Periodieke herbalancering en tactische aanpassingen'],
+        desc: 'Het samenstellen en continu optimaliseren van gediversifieerde portefeuilles, afgestemd op uw doelstellingen op lange termijn en risicobereidheid.',
+        items: ['Totale portefeuilleconstructie en -optimalisatie', 'Risico-rendementsprofilering en scenarioanalyse', 'Periodieke herbalancering'],
       },
       {
         num: '02',
-        title: 'Manager Selectie',
-        desc: 'Rigoureuze, datagedreven identificatie en due diligence van best-in-class vermogensbeheerders over alle beleggingscategorieën.',
-        items: ['Kwantitatieve screening en kwalitatieve beoordeling', 'Pre-Selection Committee en investeringsreview', 'Doorlopende monitoring en prestatieattributie'],
+        title: 'Managerselectie',
+        desc: 'Rigoureuze, datagedreven identificatie en due diligence van best-in-class beleggingsmanagers over alle beleggingscategorieën.',
+        items: ['Kwantitatieve en kwalitatieve screening', 'Proactieve sourcing en commitment pacing', 'Ondersteuning bij onboarding en implementatie'],
       },
       {
         num: '03',
-        title: 'Monitoring',
-        desc: 'Transparante, alomvattende rapportage en diepgaande risicoanalyse over alle beleggingscategorieën, custodians en structuren in één geïntegreerd platform.',
-        items: ['Multi-custodian portefeuilleaggregatie', 'Prestatieattributie en benchmarking', 'Aangepaste dashboards en realtime toegang', 'Factorgebaseerde risicodecompositie', 'Stresstesting en staartrisico-analyse', 'Valuta- en liquiditeitsblootstellingsbeheer'],
+        title: 'Monitoring & Rapportage',
+        desc: 'Continu toezicht en geconsolideerde rapportage, voor volledige transparantie over de portefeuille.',
+        items: ['Prognoses op korte en lange termijn', 'Bijhouden van markt- en portefeuilleontwikkelingen', 'Monitoring via toonaangevende dataleveranciers'],
       },
       {
         num: '04',
-        title: 'Advies',
-        desc: 'Deskundige begeleiding in publieke en private markten — tactische allocatie, rigoureuze managerselectie en toegang tot institutionele private market-mogelijkheden.',
-        items: ['Aandelen- en vastrentende fondsselectie', 'Tactische asset allocatie en herbalancering', 'ETF- en indexstrategie-implementatie', 'Left tail hedging', 'Private equity en venture capital allocatie', 'Co-investeringen en directe deal sourcing', 'Secundaire markt-mogelijkheden', 'Infrastructuur', 'Private debt'],
+        title: 'Kasstroomplanning',
+        desc: 'Uitgebreide liquiditeits- en kasstroomplanning, ondersteund door ons zelf ontwikkelde prognosemodel, om beleggingshorizonten af te stemmen op persoonlijke en familiale verplichtingen.',
+        items: ['Meerjarige kasstroomprojecties', 'Liquiditeitsbeheer en kapitaalplanning', 'Distributie- en capital call-prognoses'],
       },
       {
         num: '05',
-        title: 'Cash Flow Planning',
-        desc: 'Uitgebreide liquiditeitsplanning en cashflow-monitoring om investeringshorizonten af te stemmen op persoonlijke en familiale verplichtingen.',
-        items: ['Meerjarige cashflowprojecties', 'Liquiditeitsbeheer en commitment pacing', 'Distributie- en capital call-prognoses'],
+        title: 'Operationele Excellentie',
+        desc: 'End-to-end operationele ondersteuning gedurende de volledige beleggingscyclus, van structurering en transities tot doorlopend data- en documentbeheer.',
+        items: ['Transitiemanagement en structurering van beleggingen', 'Onderhandeling over bankkosten en ondersteuning bij KYC/AML', 'Corporate actions en document- en stakeholdermanagement'],
       },
     ],
   },

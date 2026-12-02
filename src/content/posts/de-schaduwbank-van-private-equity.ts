@@ -15,7 +15,7 @@ The remaining question is who ultimately the investors in the leveraged loans ar
 
 Investments in CLO equity bear initial credit losses but also offer attractive return potential (approximately 12% per annum since 2003). Nevertheless, CLO equity constitutes a relatively limited portion of illiquid investment portfolios, compared to more prominent investment categories such as private equity.
 
-![](/images/blog/schaduwbank-private-equity.png)
+![Structure of a CLO](/images/blog/schaduwbank-en-fig1.png)
 
 Common reasons for not investing in CLOs are higher complexity and confusion with the infamous Collateralized Debt Obligations (CDOs), known from the 2008 financial crisis. Besides the acronym appearing similar to CLOs, they have no financial exposure correspondence. Furthermore, some investors believe CLOs provide double exposure to companies held by private equity managers. However, while the underlying companies show some overlap, the risk-return profile of CLO equity is actually complementary to private equity and forms a valuable addition to the portfolio. These diversification benefits are driven by several components:
 
@@ -27,9 +27,9 @@ Common reasons for not investing in CLOs are higher complexity and confusion wit
 
 **4. Interest Rate Impact.** Because both leveraged loans and CLO debt tranches have variable interest rates, CLO equity returns are relatively robust to rising rates. However, for private equity investors, returns are pressured by higher interest costs experienced by their companies.
 
-On a vintage basis, there is clear diversification benefit visible from including both investment categories to stabilize returns of an illiquid portfolio.
+On a vintage basis, there is clear diversification benefit visible from including both investment categories to stabilise returns of an illiquid portfolio.
 
-![](/images/blog/schaduwbank-fig2.png)
+![Return development by vintage 2003 - 2020](/images/blog/schaduwbank-en-fig2.png)
 
 Additionally, CLOs offer early and stable distributions that can be used to finance other cash flow needs (such as private equity capital calls). All in all, CLOs form an important but less well-known financier of private equity transactions. The CLO capital structure offers potentially enhanced returns for investors with higher risk tolerance and a long-term investment horizon. Thus, riskier investments in CLO equity are potentially complementary to private equity in terms of return and cash flow profile.
 

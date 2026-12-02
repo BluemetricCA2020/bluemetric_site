@@ -2,12 +2,14 @@ import { useEffect, useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
 import { useT } from '../../hooks/useT'
 import { navTranslations } from '../../i18n/translations/nav'
+import { useLanguage } from '../../i18n/LanguageContext'
 import MobileNav from './MobileNav'
 
 export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const t = useT(navTranslations)
+  const { lang, setLang } = useLanguage()
 
   useEffect(() => {
     const sentinel = document.createElement('div')
@@ -59,12 +61,11 @@ export default function Nav() {
               </svg>
               {t.clientLogin}
             </a>
-            {/* DUTCH DISABLED — to re-enable, uncomment the block below */}
-            {/* <div className="lang-toggle">
+            <div className="lang-toggle">
               <button className={lang === 'en' ? 'active' : ''} onClick={() => setLang('en')}>EN</button>
               <span>|</span>
               <button className={lang === 'nl' ? 'active' : ''} onClick={() => setLang('nl')}>NL</button>
-            </div> */}
+            </div>
           </div>
           <button
             className={`nav-hamburger${mobileOpen ? ' open' : ''}`}

@@ -7,31 +7,41 @@ const post: Post = {
   date: '2024-03-01',
   tag: 'Private Equity',
   image: '/images/blog/persistentie-private-equity.png',
-  body: `Private equity managers promote their funds to potential investors based on (strong) historical performance. However, an age-old adage teaches that "results achieved in the past offer no guarantee for the future." Nevertheless, a private equity manager's track record can be indicative of the investment proposition. Researchers established early this century that so-called _persistence_ exists within private equity. Strong relative performance in previous funds increased the likelihood of a successful follow-up fund.
+  body: `Private equity managers promote their funds to potential investors on the basis of (strong) historical performance. Although a track record is indicative of fund performance, it offers insufficient guidance for investors. They require a broader and, above all, more practical framework for their allocation decisions.
 
-Since then, the private equity market has developed rapidly with significantly increasing competition, larger funds, and a broad range of investment strategies. At the same time, leverage became commonplace and identifying "undiscovered" companies became increasingly challenging. Recent research quantifies a significant effect whereby the persistence of Buyout funds has declined substantially. Since the turn of the century, well-performing funds have a 10% lower chance of achieving similarly strong relative performance.
+## Decline in Persistence
 
-![](/images/blog/persistentie-private-equity.png)
+An age-old adage teaches that ‘results achieved in the past offer no guarantee for the future’. Nevertheless, researchers established early this century that so-called _persistence_ exists within private equity. Strong relative performance in previous funds increases the likelihood of a successful follow-on fund.
 
-Persistence is an abstract concept where a one-dimensional approach (based on historical performance) may fall short. Like Plato's Theory of Forms, investors have an "idea" of what persistence means, but cannot precisely observe it in practice. To assess the predictive power of a track record, it is wise to also examine other influential factors. In other words, the discussion about persistence of results requires a much broader perspective.
+Since then, the private equity market has developed rapidly, with strongly increasing competition, larger funds and a broad range of investment strategies. At the same time, the use of debt (_leverage_) became commonplace and identifying ‘undiscovered’ companies became increasingly challenging. This made it harder for a fund manager to distinguish itself in terms of approach and/or performance.
 
-Professional investors will rarely base an allocation decision solely on returns. If this were the case, any potential competitive advantage would be marginal due to the decline in persistence. Conversely, research into institutional investors concludes that some consistently achieve better performance than would be expected by chance.
+It is therefore a question what the impact of these developments has been on the previously observed persistence. Recent research quantifies a significant effect whereby the persistence of _Buyout_ funds has declined substantially. Since the turn of the century, well-performing funds have a 10% lower chance of achieving a similarly strong (relative) performance (see figure).
 
-With a well-known and relatively simple recipe, it matters less which cook prepares the dish. It is therefore unlikely that consistently selecting good or bad managers can be explained solely by analyzing a track record. This implies that future returns also depend on other (harder to observe) factors. Below are several potential candidates and considerations.
+![Probability of relative return in top quartile (25%)](/images/blog/persistentie-en-fig1.png)
 
-**1. Deal Dependency.** Fund returns are the result of individual transactions (after costs). Further analysis of return distribution within the fund provides insight into how much fund performance depends on outliers. It appears that limiting loss-making deals is more decisive for persistence than achieving a few home runs that drive fund returns.
+## A ‘Perfect’ Idea
 
-**2. Qualitative Factors.** The lower measurability of these factors leads to increased subjectivity. Assessing aspects such as team cohesion, organizational stability, or robustness of internal processes is harder to generalize. Nevertheless, qualitative factors do have influence on the risk-return profile of a fund and form an essential link in the due diligence process.
+According to Plato’s _Theory of Forms_, valuable knowledge, _episteme_, can be derived from elusive and timeless ‘ideas’. Due to, among other things, practical limitations for investors and a continuously changing market landscape, the idea of persistence can never be observed in perfect form. At best, it can be approximated through observations of the (unruly) reality, i.e. the _doxa_. The discussion on persistence therefore requires a much broader field of view than the one-dimensional approach based on historical performance. Only then can investors properly assess the information content of a track record.
 
-**3. Data Availability.** During the selection phase, investors do not have final fund performance because most recent investments have not yet been sold. As a result, the figures available at that time can differ significantly from the ultimate return. Even if private equity managers' final performances are persistent, this interim uncertainty limits practical usability for the investment decision.
+Professional investors therefore rarely base allocation decisions solely on returns. If this were the case, any potential competitive advantage would be marginal due to the measured decline in persistence. Conversely, research into institutional investors concludes that some consistently manage to select better-performing funds than would be expected by chance. In short, this finding suggests that professional investors also take other (harder to observe) factors into account in their manager selection process, and that future returns also depend on these.
 
-In conclusion, clinging to historical performance when selecting fund managers is unwise. Persistence is influenced by many factors and depends on changes in the market landscape.
+## Considerations for Manager Selection
 
-## Bluemetric Insight
+A number of examples of considerations offer investors guidance in their selection process:
 
-Possible persistence of results cannot be adequately assessed based solely on historical fund performance. One can map the risk-return profile of a fund more accurately by, for example, (i) understanding the dispersion of underlying transactions and (ii) exploring qualitative factors. Furthermore, the information content of recent fund performance at the time of due diligence is limited. Because much of the investments remain unrealized, interim data has limited informative value for ultimate fund performance. Moreover, managers are aware of interim results at the time of fund-raising and can leverage this through, for example, optimistic valuation methodologies.
+**1. Deal Dependency.** Fund returns are the result of individual transactions (after costs). A closer analysis of the dispersion of returns within the fund provides insight into the extent to which fund performance depends on outliers. Limiting loss-making deals appears to be more decisive for persistence than achieving a few ‘home runs’ that drive fund returns.
 
-Investors should continuously refine their understanding of the "idea" of persistence and seek parameters that provide practical guidance. Ultimately, predicting persistence is only one part of implementing the investment category. An investor must weigh the desire to select only top performers against additional risks this entails. Excluding the worst performers forms an alternative framework for portfolio construction.`,
+**2. Qualitative Factors.** Here lower measurability leads to more subjectivity. Assessing other ‘ideas’ such as team cohesion, organisational stability or the robustness of internal processes is harder to generalise. Nevertheless, qualitative factors do influence the risk-return profile of a fund and form an indispensable link in the _due diligence_ process.
+
+**3. Data Availability.** During the selection phase, investors do not have final fund performance, because the bulk of recent investments has not yet been realised. As a result, the figures available at that moment can differ considerably from the final return. Moreover, managers are aware of interim results at the time of their fundraising and can respond to this through, for example, optimistic valuation methodologies. The recent research on persistence also observes that this interim data has virtually no predictive power for performance in the top quartile. Even if the ultimate performance of private equity managers proves persistent, this interim uncertainty limits its practical usefulness for the investment decision.
+
+## A More Practical Framework
+
+In conclusion, clinging to historical performance is unwise when selecting fund managers. Persistence is influenced by many factors and depends on developments in the market landscape. The unchanging and perfect ‘idea’ of persistence thus turns out to be a concept that is harder to observe successfully in reality.
+
+Investors can make an attempt by continuing to innovate in analysis. Concrete ways of doing so are the continuous search for relevant factors and making hard-to-quantify elements ‘measurable’, such as collaboration within a team or dependence on outliers. Continuously recalibrating the manager selection framework enables an investor to better anticipate changing (potential) persistence of funds.
+
+In addition, investors can examine to what extent fund characteristics match the intended return potential and risk profile. For example, the wish to select only top performers must be weighed against the additional risks this entails. Excluding the worst performers forms an alternative framework for portfolio construction.`,
 }
 
 export default post

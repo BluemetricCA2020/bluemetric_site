@@ -25,7 +25,7 @@ Most retail investors have entered through the latter two categories, which carr
 
 These concerns were clearly visible in the declining prices of publicly traded BDCs (see Figure 1). In March, BDCs traded at an average discount of 26% relative to the book value of the underlying loan portfolio.
 
-![Figure 1 — BDC Performance vs. Global Equity Market](/images/pc-bdc-performance.png)
+![Figure 1 – BDC Performance vs. Global Equity Market](/images/pc-bdc-performance.png)
 
 A comparable decline in confidence is evident among non-traded BDCs: during the first quarter of 2026, investors requested redemptions averaging 12% of fund size, well above the quarterly limit of 5% that most funds apply. As managers were unable to honour all requests, the instrument proved less liquid than expected during periods of market stress. An extreme example is the funds of manager Blue Owl, where redemption requests reached 22% and even 40% within their technology-focused fund. The question is to what extent these price declines and redemption requests are justified. Answering that requires a distinction between the fundamental credit risk of the underlying loans and sentiment around the market segment.
 
@@ -33,9 +33,9 @@ A comparable decline in confidence is evident among non-traded BDCs: during the 
 
 After a relatively long period of stability, concerns about credit risk first arose in September 2025: the bankruptcies of First Brands and Tricolor exposed major fraud cases and underscored the importance of thorough analysis of the underlying companies in which one invests.
 
-Earlier this year, a more systematic shock followed with the 'SaaS-pocalypse'. Software has traditionally been one of the preferred sectors for lenders due to its predictable and scalable business model, driven by recurring subscriptions and high margins. Autonomous AI agents are putting this under pressure: per-user licences become less logical when one agent works on behalf of multiple users, and selling additional modules becomes harder as generic models make functionality more broadly available. This led to sharp declines in the software loan market (see Figure 2).
+Earlier this year, a more systematic shock followed with the ‘SaaS-pocalypse’. Software has traditionally been one of the preferred sectors for lenders due to its predictable and scalable business model, driven by recurring subscriptions and high margins. Autonomous AI agents are putting this under pressure: per-user licences become less logical when one agent works on behalf of multiple users, and selling additional modules becomes harder as generic models make functionality more broadly available. This led to sharp declines in the software loan market (see Figure 2).
 
-![Figure 2 — Loan Market Price Declines](/images/pc-loan-prices.png)
+![Figure 2 – Loan Market Price Declines](/images/pc-loan-prices.png)
 
 BDCs have significant exposure to software companies, at approximately 20 to 30%. The sector correction therefore contributed substantially to the price declines of BDCs. Not all software exposure is equal, however. Business-critical software with high switching costs, such as a fully integrated ERP system, remains relevant. Standalone tools for tasks such as note-taking or simple data processing are expected to face greater risk of replacement by an AI agent.
 
