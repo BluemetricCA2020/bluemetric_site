@@ -67,8 +67,8 @@ export default function Services() {
                 <p className="services-sub">{t.advisoryDesc} {t.advisoryDesc2}</p>
               </div>
               <div className="slider-arrows">
-                <button className="slider-arrow" onClick={() => slideServices(-1)} aria-label="Previous">&larr;</button>
-                <button className="slider-arrow" onClick={() => slideServices(1)} aria-label="Next">&rarr;</button>
+                <button className="slider-arrow" onClick={() => slideServices(-1)} aria-label={t.prevLabel}>&larr;</button>
+                <button className="slider-arrow" onClick={() => slideServices(1)} aria-label={t.nextLabel}>&rarr;</button>
               </div>
             </div>
 
@@ -88,7 +88,7 @@ export default function Services() {
                   </div>
                 ))}
               </div>
-              <div className="services-progress" role="group" aria-label={`Slide ${activeDot + 1} of ${dots.length}`}>
+              <div className="services-progress" role="group" aria-label={t.slideOf.replace('{n}', String(activeDot + 1)).replace('{total}', String(dots.length))}>
                 {dots.map((_, i) => (
                   <div key={i} className={`services-progress-dot${i === activeDot ? ' active' : ''}`} />
                 ))}

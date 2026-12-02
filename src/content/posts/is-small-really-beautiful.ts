@@ -17,9 +17,7 @@ In private equity, a similar dynamic exists in fundraising. Successful buyout ma
 
 A logical starting point for this question is to assess the historical returns of buyout managers. Looking at performance ranked by fund size and adjusted for the specific vintage year, a clear pattern emerges (see Figure 1). Smaller funds offer potentially stronger performance than larger funds. However, the same sword cuts both ways: the likelihood of significantly below-average returns also increases. On average, the difference between the two market segments is marginal.
 
-![Figure 1 — Impact of Fund Size on Performance](/images/pe-fund-size-performance.svg)
-
-_Source: Preqin; performance ranked by fund size, vintage-adjusted._
+![Figure 1: Impact of fund size on performance](/images/blog/is-small-really-beautiful-en-fig1.png)
 
 Furthermore, the data presented may be subject to a selection bias. The availability of data on Small Cap funds depends more heavily on managers who voluntarily disclose their own results. Since underperforming funds are less inclined to publicise their track record, an artificially upward bias in reported Small Cap performance may arise, skewing conclusions in favour of the Small Cap segment. (Many private markets databases rely on the Freedom of Information Act for their data, which requires public pension funds to disclose their investments. Given their large capital positions, most pension funds invest primarily in Large Cap funds, making information provision in that segment comparatively more transparent.)
 

@@ -5,7 +5,7 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation'
 import { useDocumentTitle } from '../hooks/useDocumentTitle'
 import { useLanguage } from '../i18n/LanguageContext'
 import { researchTranslations } from '../i18n/translations/research'
-import { posts, tags } from '../content'
+import { posts, tags, localizePost } from '../content'
 import PageHeader from '../components/shared/PageHeader'
 import Footer from '../components/layout/Footer'
 
@@ -94,7 +94,7 @@ export default function Research() {
               <Link to={`/research/${post.slug}`} className="research-card" key={post.slug}>
                 <div className="research-card-body">
                   <div className="research-tag">{post.tag}</div>
-                  <h2>{post.title}</h2>
+                  <h2>{localizePost(post, lang).title}</h2>
                   <p className="research-meta">{post.author} · {new Date(post.date).toLocaleDateString(lang === 'nl' ? 'nl-NL' : 'en-GB', { year: 'numeric', month: 'long' })}</p>
                   <span className="research-link">{t.readLink}</span>
                 </div>
@@ -103,12 +103,12 @@ export default function Research() {
           </div>
 
           {totalPages > 1 && (
-            <nav className="research-pagination" aria-label="Research pagination">
+            <nav className="research-pagination" aria-label={t.paginationLabel}>
               <button
                 className="research-pagination-btn research-pagination-nav"
                 onClick={() => goToPage(page - 1)}
                 disabled={page === 1}
-                aria-label="Previous page"
+                aria-label={t.prevPage}
               >
                 ←
               </button>
@@ -126,7 +126,7 @@ export default function Research() {
                 className="research-pagination-btn research-pagination-nav"
                 onClick={() => goToPage(page + 1)}
                 disabled={page === totalPages}
-                aria-label="Next page"
+                aria-label={t.nextPage}
               >
                 →
               </button>

@@ -15,7 +15,7 @@ The two primary principles for drawing up a strategic allocation are (i) that di
 
 Recent research places a critical note on these principles and argues that a portfolio consisting entirely of equities leads to better long-term outcomes than diversified alternatives. The finding holds even during scenarios where equities perform poorly.
 
-![](/images/blog/onconventionele-wijsheden.png)
+![Wealth after forty years](/images/blog/onconventionele-en-fig1.png)
 
 A possible reason why their conclusion goes against the consensus lies in the design of the study. Researchers had access to detailed data from all developed countries, while other research focuses on the U.S. Additionally, a simulation technique was used that is better able to replicate the long-term patterns of capital markets.
 
@@ -23,7 +23,7 @@ Another finding is that bonds over long periods correlate more with equities tha
 
 ## Bluemetric Insight
 
-Optimally allocating assets is a complex and dynamic question for every investor. Despite empirical evidence that fully allocating to equities would lead to optimal results, it is not advisable to adopt this advice directly. In addition to numerical considerations, investors should also incorporate behavioral aspects of their investments. A portfolio consisting solely of equities may indeed lead to the best results, but will experience larger price fluctuations along the way. For applying such a strategy, investors must determine whether they can withstand the increased volatility.`,
+Optimally allocating assets is a complex and dynamic question for every investor. Despite empirical evidence that fully allocating to equities would lead to optimal results, it is not advisable to adopt this advice directly. In addition to numerical considerations, investors should also incorporate behavioural aspects of their investments. A portfolio consisting solely of equities may indeed lead to the best results, but will experience larger price fluctuations along the way. For applying such a strategy, investors must determine whether they can withstand the increased volatility.`,
 }
 
 export default post

@@ -2,64 +2,50 @@ import type { Post } from '../types'
 
 const post: Post = {
   slug: 'warren-buffett-private-markets',
-  title: "Buffett's Paradox: Cautioning Against Private Equity While Running One",
+  title: 'Is Warren (Secretly) Snacking from the Private Buffet?',
   author: 'Team Bluemetric',
   date: '2024-10-30',
   tag: 'Private Equity',
   image: null,
-  body: `At the 2023 annual shareholder meeting of Berkshire Hathaway (BH), Warren Buffett once again cautioned against private equity, asserting that BH could generate better returns on private acquisitions than PE firms, without the hefty fees. It is a recurring theme in his annual letters and shareholder meetings: PE is expensive, opaque, and not worth the premium. Yet a closer look at BH's own investment record and portfolio composition raises an interesting question: is Buffett warning against a strategy he himself has been executing for decades?
+  body: `While Warren Buffett was still warning investors about private markets at an annual meeting, the investment company of the “Oracle of Omaha” is putting a large part of its capital into private companies.
 
-BH's long-term track record speaks for itself. Since 1987, BH shares have outperformed the S&P 500 by a wide margin. Over the period 1965–2022, BH generated an annualised return of 19.8% versus 9.9% for the S&P 500.
+Warren Buffett, also known as the ‘Oracle of Omaha’, is known for his impressive track record relative to the benchmark he chose himself, the S&P 500 (see Figure 1). His approach seems simple, with a focus on businesses he understands, a long-term vision and the avoidance of complex markets. In short, through his investment company Berkshire Hathaway (BH), Buffett looks for robust businesses at an attractive valuation.
 
-![Figure 1 — Berkshire Hathaway Return Since 1987](/images/bh-performance-1987.svg)
+![Figure 1: Return Berkshire Hathaway since 1987](/images/blog/warren-buffett-en-fig1.png)
 
-_Source: Bloomberg (December 1987 – September 2024), indexed to 100 at start._
+One of Buffett’s most outspoken positions concerns private equity (PE). At a BH annual meeting he warned investors to stay far away from the asset class: “avoid them like the plague”. He regards PE as illiquid, expensive and without extra return once adequately adjusted for the higher risks. This stance is striking given that BH itself invests a large part of its capital in private companies.
 
-This exceptional performance has elevated Buffett to a near-mythical status in investment circles. His reluctance to engage with the fees and leverage of conventional PE seems principled. But the comparisons he draws, between BH's low-cost, long-term ownership and the short-term financial engineering of PE firms, deserve scrutiny. As Buffett himself once put it: PE firms "avoid them like the plague" as competitors for acquisitions, because BH operates with permanent capital and no exit pressure.
+Oracles are known for their cryptic statements, which can often be interpreted in several ways depending on the listener. It is therefore unclear what investors can concretely infer from the critical note Buffett sounds on PE. The answer to this question is complex and has multiple layers.
 
-The paradox deepens when one examines the composition of his portfolio and the academic literature on the sources of his returns.
+## 1. Buffett’s Returns Examined
 
-## 1. Buffett's Returns Examined
+Many regard Buffett’s statements as prophecy, given BH’s great investment success as well as its immensely popular and well-attended shareholder meetings. Since 1987 the company has achieved an annual return of 16.0%, compared with 11.3% for the S&P 500. Many studies have examined his impressive track record and try to explain it. For example, for every dollar of equity BH also holds 0.6 dollars of debt, which boosts returns through leverage. In addition, Buffett’s approach results in exposure to investment styles such as ‘value’ and ‘quality’. When BH’s performance is adjusted for these, the outperformance is substantially lower.
 
-Academic research has sought to decompose BH's exceptional return. A widely cited study by Frazzini, Kabiller, and Pedersen (2018) found that much of Buffett's alpha can be attributed to two systematic factors: the use of modest leverage (approximately 1.7x) and a consistent preference for quality, low-risk, and value-oriented stocks, characteristics captured by well-known factor models.
+Viewed from a less technical perspective, BH has performed roughly in line with the S&P 500 over the past 20 years. The long-term premium of almost 5% was therefore achieved entirely in the period 1987 up to and including 2004 (see Figure 2). In short, Buffett has achieved strong returns, but even oracles do not have a monopoly on wisdom when it comes to consistently beating the market.
 
-Once these exposures are accounted for, the residual alpha shrinks considerably. Furthermore, when the trailing five-year return of BH is compared to the S&P 500, a clear convergence trend emerges over the past two decades (Figure 2). In the 1990s, BH's trailing five-year return regularly exceeded 30–38% per year. Since the mid-2000s, it has generally tracked closer to the broader market.
-
-![Figure 2 — Trailing 5-Year Annualised Returns](/images/bh-trailing-5yr.svg)
-
-_Source: Bloomberg (1992–2022), trailing 5-year annualised total returns._
-
-This does not diminish the achievement: generating market-like returns at scale, with a favourable risk profile, is itself remarkable. But it does suggest that the exceptional performance of the 1980s and 1990s was not simply the product of stock picking genius alone.
+![Figure 2: Return previous 5 years](/images/blog/warren-buffett-en-fig2.png)
 
 ## 2. Buffett and Private Markets
 
-A less frequently discussed dimension of BH's strategy is the extent to which it resembles a private equity approach. The majority of BH's assets, estimated at 42–55% of its portfolio over the past two decades, are held in wholly-owned private operating businesses, not publicly traded securities (Figure 3).
+Buffett’s criticism of PE is supported by research which calculates that, adjusted for risk, PE on average does not offer superior returns relative to listed equities. In particular, the combination of higher costs and risks (such as leverage and illiquidity) supports Buffett’s warning. Yet a substantial part of BH’s balance sheet consists of private investments (see Figure 3).
 
-![Figure 3 — Berkshire Hathaway Asset Allocation](/images/bh-asset-allocation.svg)
+![Figure 3: Asset Allocation Berkshire Hathaway](/images/blog/warren-buffett-en-fig3.png)
 
-_Source: Berkshire Hathaway Annual Reports (2000–2020), Bluemetric estimates._
+Buffett’s investment behaviour seems paradoxical given his warnings against PE. This suggests that Buffett may hold a more nuanced position than he shows publicly. Through BH he profits from the same markets he criticises, which implies that he regards private markets as valuable in certain situations.
 
-These subsidiaries include GEICO, BNSF Railway, Berkshire Hathaway Energy, and dozens of manufacturing and services companies. BH acquires these businesses outright, retains management, provides operational autonomy, and holds them indefinitely. The capital deployment model, acquiring control positions in private companies, improving operations, and benefiting from long-term compounding, closely mirrors the logic of private equity, albeit without the fixed-term fund structure or the leverage-heavy financial engineering that Buffett publicly criticises.
+## 3. A ‘Fair’ Comparison
 
-This distinction is important. Buffett's criticism of PE is largely directed at the fee structure and the pressure to exit within a defined fund life. On those dimensions, BH differs materially. But in terms of investment philosophy, buying businesses below intrinsic value, improving governance, and holding through the cycle, the parallel is closer than his rhetoric suggests.
+Because BH has a large share of private holdings, a comparison of returns based solely on the S&P 500 may not be sufficient. In that way, the added value of private markets is not included in the comparison. A ‘fair’ comparison should also include this exposure (as well as the exposure to cash).
 
-## 3. A 'Fair' Comparison
+Since 2000 it has been possible to incorporate the returns of private markets into a ‘fair’ benchmark. Although BH has outperformed the S&P 500 by almost 2% p.a. since then, this excess return disappears entirely once the returns of private markets (PE North America) and cash are incorporated into the benchmark (see Figure 4). Logically, this is a result of the strong performance of PE over the same period, at well over 12% p.a. This illustrates the potential added value that private investments can offer over public markets.
 
-If a significant portion of BH's assets consists of private businesses, then the S&P 500, a public equity benchmark, is arguably the wrong benchmark. A more appropriate comparison would blend a public equity index with a private market benchmark, weighted according to BH's actual portfolio composition.
-
-Frazzini, Kabiller, and Pedersen (2018) constructed such a blended benchmark. When BH's performance is measured against this adjusted standard, the apparent outperformance narrows substantially (Figure 4). BH's annualised return of approximately 9.9% over the period 2000–2022 aligns almost exactly with the adjusted fair benchmark of 9.9%, while the conventional S&P 500 benchmark delivered approximately 8.2% per year over the same period.
-
-![Figure 4 — Berkshire Hathaway vs Adjusted Benchmark (indexed 100)](/images/bh-fair-benchmark.svg)
-
-_Source: Bloomberg; Frazzini, Kabiller & Pedersen (2018), adjusted for private market exposure._
-
-In other words, once the appropriate benchmark is applied, one that accounts for BH's substantial private market exposure, the performance edge over the fair benchmark all but disappears. Buffett's returns are consistent with what one would expect from a well-run, diversified business with meaningful private market allocation.
+![Figure 4: Correction private exposure](/images/blog/warren-buffett-en-fig4.png)
 
 ## Conclusion: Ambiguous Wisdom
 
-None of this diminishes the real achievements of BH or the genuine insight in Buffett's investment principles. His discipline, his patience, his focus on durable competitive advantages, and his long-term ownership culture have created extraordinary value over six decades. These qualities are rare and worth studying.
+On the surface, Buffett appears to be an investor who consistently achieves better results with a simple approach. This has earned him the status of Oracle of Omaha, as a result of which his statements on, among other things, PE are rarely contested. Although his rejection of PE seems justified at first sight, it ignores the potential added value of these markets, from which he himself actively profits. In addition, BH’s performance over the past two decades has been roughly in line with the S&P 500. Finally, the investment giant itself has a substantial exposure to leverage and private companies, which (probably) contributed positively to its stock market return.
 
-But the specific criticism of private equity deserves to be read with nuance. When Buffett warns against PE, his objections are largely structural: the fee drag, the leverage, the exit pressure. When stripped of those structural features, what remains of the PE philosophy, control ownership of private businesses, operational involvement, and long-term compounding, is precisely what BH itself does at scale. Investors evaluating private market allocations would do well to keep this distinction in mind: the best critique of PE may lie not in rejecting private ownership, but in demanding better terms.`,
+All in all, a look under the hood of BH gives a more nuanced perspective on an icon who publicly takes strong positions on PE, but at the same time owes part of its success to the extensive buffet that private markets have to offer.`,
 }
 
 export default post

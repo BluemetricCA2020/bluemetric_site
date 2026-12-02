@@ -11,6 +11,9 @@ interface ResearchText {
   readLink: string
   filterAll: string
   note: string
+  paginationLabel: string
+  prevPage: string
+  nextPage: string
   cards: ResearchCard[]
 }
 
@@ -22,6 +25,9 @@ export const researchTranslations: { en: ResearchText; nl: ResearchText } = {
     readLink: 'Read article →',
     filterAll: 'All subjects',
     note: 'Our research publications are available to clients and qualified investors. Contact us for access.',
+    paginationLabel: 'Research pagination',
+    prevPage: 'Previous page',
+    nextPage: 'Next page',
     cards: [
       { tag: 'Private Markets', title: 'Private Equity Market Update H2 2024', meta: 'Research Paper · Q4 2024' },
       { tag: 'Macro Outlook', title: 'Global Economic Outlook 2025', meta: 'White Paper · Q1 2025' },
@@ -30,12 +36,15 @@ export const researchTranslations: { en: ResearchText; nl: ResearchText } = {
     ],
   },
   nl: {
-    pageLabel: 'Inzichten',
+    pageLabel: 'Onderzoek',
     pageHeading: 'Inzichten & Publicaties',
     pageSub: 'Onderzoeksgedreven perspectieven op markten, asset allocatie en portefeuillestrategie.',
     readLink: 'Lees artikel →',
     filterAll: 'Alle onderwerpen',
     note: 'Onze onderzoekspublicaties zijn beschikbaar voor cliënten en gekwalificeerde beleggers. Neem contact op voor toegang.',
+    paginationLabel: 'Paginering onderzoek',
+    prevPage: 'Vorige pagina',
+    nextPage: 'Volgende pagina',
     cards: [
       { tag: 'Private Markets', title: 'Private Equity Market Update H2 2024', meta: 'Research Paper · Q4 2024' },
       { tag: 'Macro-economie', title: 'Global Economic Outlook 2025', meta: 'White Paper · Q1 2025' },

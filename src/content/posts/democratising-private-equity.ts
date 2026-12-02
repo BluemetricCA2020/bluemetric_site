@@ -9,9 +9,9 @@ const post: Post = {
   image: null,
   body: `Evergreen funds promise to democratise Private Equity. Lower entry thresholds, increased liquidity, and broad diversification sound attractive, especially for non-institutional investors. But as always: _there is no such thing as a free lunch_. Are evergreens a welcome innovation for the wider public, or primarily beneficial for the provider?
 
-Private Equity has traditionally been known as an exclusive asset class, largely reserved for institutional parties such as pension funds, insurers, and wealthy families. Characteristic features of PE funds, long durations (10+ years), limited liquidity, and high minimum commitments, make the asset class inaccessible for most individuals and smaller institutions.
+Private Equity has traditionally been known as an exclusive asset class, largely reserved for institutional parties such as pension funds, insurers, and wealthy families. Characteristic features of PE funds are long durations (10+ years), limited liquidity, and high minimum commitments. These thresholds make PE of limited accessibility to most individuals and smaller institutions.
 
-In recent years, that has begun to change. Driven by the broader trend of 'democratisation' of alternative investments, so-called evergreen funds are on the rise. These structures offer investors more flexible access to private markets, with lower minimum investment amounts, greater liquidity, and broad diversification. But is the grass really greener on the evergreen side?
+In recent years, that has begun to change. Driven by the broader trend of ‘democratisation’ of alternative investments, so-called evergreen funds are on the rise. These structures offer investors more flexible access to private markets, with lower minimum investment amounts, greater liquidity, and broad diversification. Is the grass really greener with evergreen funds, or are there snakes hiding underneath?
 
 ## Is the Grass Greener?
 
@@ -23,7 +23,7 @@ The convenience of investing through a single fund, the broad diversification, a
 
 ## Permanent Capital, Structural Advantage
 
-The growing interest in evergreen funds does not originate solely from investors: fund managers (GPs) increasingly view these structures as a valuable complement to their traditional funds. Evergreens offer GPs **permanent capital**: unlike classic funds, where capital is returned after divestments, assets in an evergreen fund remain continuously invested. This generates a more stable stream of management fee income and reduces the pressure to raise new funds, a significant advantage in the current challenging fundraising environment.
+The growing interest in evergreen funds does not originate solely from investors: fund managers (GPs) increasingly view these structures as a valuable complement to their traditional funds. Evergreens offer GPs **permanent capital**: unlike classic funds, where capital is returned after divestments, assets in an evergreen fund remain **continuously invested**. This generates a **more stable stream of management fee income** and reduces the pressure to raise new funds, a significant advantage in the current **challenging fundraising environment**.
 
 In addition, evergreens open the door to a **new group of investors**. Through lower entry thresholds and a relatively straightforward structure, GPs can also serve smaller investors who were previously difficult to reach within the classic PE model. This opens new **distribution channels** and broadens the diversity of market participants.
 
@@ -39,11 +39,9 @@ Evergreens offer advantages in terms of accessibility, liquidity, and diversific
 
 **Liquidity illusion?** Despite periodic redemption opportunities at the evergreen level, the liquidity of the underlying private investments is typically limited. During market stress, redemption gates can force investors to remain (partly) invested. In extreme cases, redemptions may be suspended entirely, or investments may need to be sold at a discount. Liquidity is therefore not guaranteed.
 
-These factors have translated into lower performance than conventional PE funds. Since 2009, five leading evergreen funds achieved an average return of 11.6% per year, compared to 14.4% for the broader PE market (see Figure 1).
+These factors have translated into lower performance than conventional PE funds. Since 2009, five leading evergreen funds achieved an average return of 11.6% per year, compared to **14.4%** for the broader PE market (see chart).
 
-![Figure 1 — Performance Since 2010 (indexed to 100)](/images/pe-evergreen-performance.svg)
-
-_Sources: Preqin, Bloomberg. Evergreens: Partners Group, HarbourVest, Hamilton Lane, StepStone and Carlyle._
+![Performance since 2010 (31 Dec 2009 = 100)](/images/blog/democratising-private-equity-en-fig1.png)
 
 ## Access at a Price
 

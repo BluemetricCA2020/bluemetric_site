@@ -15,17 +15,17 @@ It seems central banks have succeeded; after one of the most aggressive tighteni
 
 **2. Declining deal activity.** After consecutive record years, transaction volume in 2023 is at a low level (Figure 1).
 
-![Figure 1 — Deal Activity Development](/images/pe-deal-activity.svg)
+![Figure 1 - Deal activity development](/images/blog/outlook-en-fig1.png)
 
 In addition to the challenge around debt financing, valuations are at a more conservative level (Figure 2), leading to delays in the sale of portfolio companies. Logically, this does not benefit the much-needed distributions.
 
-![Figure 2 — Valuations](/images/pe-valuations.svg)
+![Figure 2 - Valuations](/images/blog/outlook-en-fig2.png)
 
-**3. More selective fundraising.** (i) the absence of distributions, (ii) a more sombre market sentiment, and (iii) intense competition are hindering fund managers in their growth ambitions. In 2023, it took an average of 19 months to raise new fund capital, compared to 15 months in 2019. Moreover, investors have become more selective, with established private equity names capturing the majority of new capital.
+**3. More selective fundraising.** (i) The absence of distributions, (ii) a more sombre market sentiment, and (iii) intense competition are hindering fund managers in their growth ambitions. In 2023, it took an average of 19 months to raise new fund capital, compared to 15 months in 2019. Moreover, investors have become more selective, with established private equity names capturing the majority of new capital.
 
 ## The Twelve Labours
 
-In short, private equity managers are certainly not facing an easy task. Perhaps they can draw inspiration from Greek mythology. There, the hero Hercules faced twelve gruelling tasks as penance for his 'reckless' actions. The lengthy journey Hercules had to undertake to complete these labours required a broad range of skills. The regenerating heads of the water monster _Hydra_ called for adaptability, while strategic thinking proved decisive in defeating the lion of _Nemea_. Although current market conditions will test private equity managers in an analogous manner, it offers them an excellent opportunity to justify their costly fee structure. Since not every fund manager has a Greek hero within, the question of whether private equity returns will flatten is legitimate.
+In short, private equity managers are certainly not facing an easy task. Perhaps they can draw inspiration from Greek mythology. There, the hero Hercules faced twelve gruelling tasks as penance for his ‘reckless’ actions. The lengthy journey Hercules had to undertake to complete these labours required a broad range of skills. The regenerating heads of the water monster _Hydra_ called for adaptability, while strategic thinking proved decisive in defeating the lion of _Nemea_. Although current market conditions will test private equity managers in an analogous manner, it offers them an excellent opportunity to justify their costly fee structure. Since not every fund manager has a Greek hero within, the question of whether private equity returns will flatten is legitimate.
 
 The days of simple leverage structures combined with multiple expansion are over. Higher interest costs and the turbulent stock market climate require managers to apply their expertise in implementing operational improvements. Parties with dedicated value creation teams are potentially better positioned to capitalise on this. Buy-and-build initiatives offer an attractive method to improve business results through synergies and (international) business expansion.
 
@@ -37,9 +37,9 @@ Finally, the need for liquidity solutions remains high for both investors and fu
 
 In conclusion, it is entirely conceivable that current challenges will further increase dispersion in fund returns as well as liquidity risks. Nevertheless, a private equity investor with solid cash flow planning, sufficient diversification, and a rigorous selection process need not face the _Stymphalian_ birds, nor the _Erymanthian_ boar, with trembling knees. The question is whether they should even adjust their strategic plan at all.
 
-Firstly, existing allocations are illiquid, which limits investors' ability to reposition their portfolio. Furthermore, dislocations and market disruptions are generally temporary in nature, while private equity funds' investment periods are precisely characterised by a longer time horizon. It is therefore difficult to implement a tactical view effectively. Finally, temporarily reducing allocations may burden the investor with high opportunity costs.
+Firstly, existing allocations are illiquid, which limits investors’ ability to reposition their portfolio. Furthermore, dislocations and market disruptions are generally temporary in nature, while private equity funds’ investment periods are precisely characterised by a longer time horizon. It is therefore difficult to implement a tactical view effectively. Finally, temporarily reducing allocations may burden the investor with high opportunity costs.
 
-Hercules ultimately triumphed and in our view, fund managers with the right strategic choices will also overcome their own 'Labours'. It is merely a matter of time before distributions resume. The well-prepared investor therefore has little to fear from _Cerberus_, the gatekeeper of Hades' underworld.`,
+Hercules ultimately triumphed and in our view, fund managers with the right strategic choices will also overcome their own ‘Labours’. It is merely a matter of time before distributions resume. The well-prepared investor therefore has little to fear from _Cerberus_, the gatekeeper of Hades’ underworld.`,
 }
 
 export default post

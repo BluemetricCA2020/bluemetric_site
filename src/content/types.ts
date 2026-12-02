@@ -7,3 +7,8 @@ export interface Post {
   image: string | null
   body: string
 }
+
+export interface PostTranslation {
+  title: string
+  body: string
+}
